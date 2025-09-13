@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "2b9dc1bbc814cea7",
+    "type": "split",
+    "children": [
+      {
+        "id": "795460d1b6dd0320",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b5e428ad95b30ad2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "databases/RDS.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "RDS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5957166ab05990a4",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e29f8e5b2b10bf0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "075ea8edfcfeb415",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4981c67a164b5954",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d0f2e8be13dca711",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a95d07dd5c688199",
+    "type": "split",
+    "children": [
+      {
+        "id": "46235eef28bd2d1f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "93b9f1cc7dedc4b6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "databases/DynamoDB.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for DynamoDB"
+            }
+          },
+          {
+            "id": "4a4aa38b3b44cdcb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "databases/DynamoDB.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from DynamoDB"
+            }
+          },
+          {
+            "id": "33b2e71e3dbdb3cb",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "9e1cf61894c0a3c0",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "databases/DynamoDB.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of DynamoDB"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "b5e428ad95b30ad2",
+  "lastOpenFiles": [
+    "scalabily/ASG.md",
+    "scalabily/APIGateway.md",
+    "machine_learning/ML.md",
+    "README.md",
+    "attachments/iam_permissions_evaluation.png",
+    "attachments/opensearch_example.png",
+    "attachments/cognito_api_gateway.png",
+    "attachments/ASG-default-policy-evaluation-flowchart.png",
+    "attachments/apigateway.png",
+    "attachments/amplify.png",
+    "analytics/LakeFormation.md",
+    "analytics/OpenSearch.md",
+    "analytics/Flink.md",
+    "analytics/Athena.md",
+    "attachments/Pasted image 20221030231124.png",
+    "attachments/fan_out.png",
+    "attachments/backup_and_restore.png",
+    "networks/GlobalAccelerator.md",
+    "networks/Route53.md",
+    "networks/VPC.md",
+    "well_architected_framework/WellArchitectedTool.md",
+    "well_architected_framework/Principles.md",
+    "access/SSM.md",
+    "computing/AMI.md",
+    "computing/Amplify.md",
+    "computing/AppRunner.md",
+    "computing/Batch.md",
+    "computing/Simple Workflow Service (SWF).md",
+    "computing/Proton.md",
+    "computing/EKS.md",
+    "computing/ElasticBeanstalk.md",
+    "computing/EC2.md",
+    "messaging/SQS.md",
+    "messaging/Pinpoint.md",
+    "messaging/MSK.md",
+    "attachments/cloudtrail.png",
+    "AWS Certified Solutions Architect - Associate.pdf",
+    "databases/DynamoDB.md.bak",
+    "databases/RDS.md.bak",
+    "databases/Timestream.md.bak",
+    "databases/QLDB.md.bak",
+    "databases/ElastiCache.md.bak",
+    "databases/Keyspaces.md.bak",
+    "dr/dr.md.bak",
+    "access/SSM.md.bak",
+    "access/EC2InstanceConnect.md.bak"
+  ]
+}

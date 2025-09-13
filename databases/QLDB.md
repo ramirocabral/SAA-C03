@@ -1,0 +1,13 @@
+# Quantum Ledger Database
+- Blockchain
+- Recording financial transactions.
+- Serverless.
+- Fully managed.
+- Highly available.
+- Replications across 3 AZs.
+- Immutable.
+- Cryptographic signature.
+- Review history of transactions.
+- Better performance than common ledger blockchain framings.
+- Use SQL to gather data.
+- No decentralizations.
